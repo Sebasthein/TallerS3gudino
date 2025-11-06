@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="TallerS3gudino.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:TallerS3gudino"
+    xmlns:views="clr-namespace:TallerS3gudino.Views"
+    Title="TallerS3gudino">
+
+    <ShellContent
+        Title="Contact Entry"
+        ContentTemplate="{DataTemplate views:View1}"
+        Route="View1" />
+
+</Shell>

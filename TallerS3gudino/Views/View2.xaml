@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TallerS3gudino.Views.View2"
+             Title="Detalles del Contacto">
+    <ContentPage.Resources>
+        <Style x:Key="DetailLabelStyle" TargetType="Label">
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="TextColor" Value="Blue" />
+            <Setter Property="FontAttributes" Value="Bold" />
+            <Setter Property="Margin" Value="0,5" />
+        </Style>
+        <Style x:Key="ValueLabelStyle" TargetType="Label">
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="TextColor" Value="Green" />
+            <Setter Property="Margin" Value="10,5" />
+        </Style>
+        <Style x:Key="IESSLabelStyle" TargetType="Label">
+            <Setter Property="FontSize" Value="20" />
+            <Setter Property="TextColor" Value="Red" />
+            <Setter Property="FontAttributes" Value="Bold" />
+            <Setter Property="Margin" Value="0,10" />
+        </Style>
+        <Style x:Key="ExportButtonStyle" TargetType="Button">
+            <Setter Property="BackgroundColor" Value="Orange" />
+            <Setter Property="TextColor" Value="White" />
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Padding" Value="20,10" />
+            <Setter Property="Margin" Value="0,20" />
+        </Style>
+    </ContentPage.Resources>
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Image Source="dotnet_bot.png" HeightRequest="100" HorizontalOptions="Center" />
+
+            <Label x:Name="IdentificationTypeLabel" Text="Tipo de Identificación:" Style="{StaticResource DetailLabelStyle}" />
+            <Label x:Name="CILabel" Text="CI:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="RUCLabel" Text="RUC:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="PasaporteLabel" Text="Pasaporte:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="NombresLabel" Text="Nombres:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="ApellidosLabel" Text="Apellidos:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="FechaLabel" Text="Fecha:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="CorreoLabel" Text="Correo:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="SalarioLabel" Text="Salario:" Style="{StaticResource ValueLabelStyle}" />
+            <Label x:Name="IESSLabel" Text="Aporte IESS:" Style="{StaticResource IESSLabelStyle}" />
+
+            <Button x:Name="ExportButton" Text="Exportar a Archivo de Texto" Clicked="OnExportClicked" Style="{StaticResource ExportButtonStyle}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

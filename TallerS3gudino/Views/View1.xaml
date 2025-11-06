@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TallerS3gudino.Views.View1"
+             Title="Ingresar Contacto">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Image Source="dotnet_bot.png" HeightRequest="100" HorizontalOptions="Center" />
+
+            <Label Text="Identificación" FontSize="18" FontAttributes="Bold" />
+            <Picker x:Name="IdentificationPicker" Title="Seleccione tipo de identificación">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>CI</x:String>
+                        <x:String>RUC</x:String>
+                        <x:String>Pasaporte</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+            <Label Text="CI (10 dígitos)" />
+            <Entry x:Name="CIEntry" Placeholder="Ingrese CI" Keyboard="Numeric" MaxLength="10" />
+
+            <Label Text="RUC (13 dígitos)" />
+            <Entry x:Name="RUCEntry" Placeholder="Ingrese RUC" Keyboard="Numeric" MaxLength="13" />
+
+            <Label Text="Pasaporte" />
+            <Entry x:Name="PasaporteEntry" Placeholder="Ingrese Pasaporte" />
+
+            <Label Text="Nombres" />
+            <Entry x:Name="NombresEntry" Placeholder="Ingrese Nombres" />
+
+            <Label Text="Apellidos" />
+            <Entry x:Name="ApellidosEntry" Placeholder="Ingrese Apellidos" />
+
+            <Label Text="Fecha" />
+            <DatePicker x:Name="FechaPicker" />
+
+            <Label Text="Correo" />
+            <Entry x:Name="CorreoEntry" Placeholder="Ingrese Correo" Keyboard="Email" />
+
+            <Label Text="Salario" />
+            <Entry x:Name="SalarioEntry" Placeholder="Ingrese Salario" Keyboard="Numeric" />
+
+            <Button x:Name="SaveButton" Text="Guardar y Ver" Clicked="OnSaveClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
